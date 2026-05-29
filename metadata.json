@@ -1,0 +1,6 @@
+{
+  "name": "ARPE Cameroon NGO",
+  "description": "Action pour le Respect et la Protection de l'Environnement (ARPE) - Official UN ECOSOC accredited environmental NGO portal showcasing giant pangolin conservation, Congo Basin forestry, and Sahel reforestation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
